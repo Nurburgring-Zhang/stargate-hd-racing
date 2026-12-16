@@ -93,7 +93,7 @@ python -m http.server 8080
 
 ### 复跑验证
 
-仓库已包含验证脚本与对应证据文件（`scripts/verify_interactive.mjs`、`scripts/live_verify.mjs`、`scripts/mobile_touch2.mjs`；证据 `evidence/verify.log`、`evidence/verify.json`、`evidence/live-verify.json`、`evidence/sheet-game.jpg`、`evidence/sheet-mobile.jpg`、`evidence/live-home.png`、`evidence/live-race.png`）。验证脚本依赖 Node、`playwright`/`playwright-core` 1.57.0 与 Playwright Firefox：
+仓库已包含验证脚本与对应证据文件（`scripts/verify_interactive.mjs`、`scripts/live_verify.mjs`、`scripts/mobile_touch2.mjs`、`scripts/explore_game.mjs`、`scripts/explore_v2_home.mjs`；证据 `evidence/verify.log`、`evidence/verify.json`、`evidence/live-verify.json`、`evidence/sheet-game.jpg`、`evidence/sheet-mobile.jpg`、`evidence/live-home.png`、`evidence/live-race.png`、`evidence/game-04-pause.png`）。验证脚本依赖 Node、`playwright`/`playwright-core` 1.57.0 与 Playwright Firefox：
 
 ```powershell
 npm install
@@ -101,6 +101,8 @@ npx playwright install firefox
 python -X utf8 scripts/build_index.py index.html
 node scripts/verify_interactive.mjs   # 桌面 20 项真实浏览器验证，期望 exit 0
 node scripts/mobile_touch2.mjs        # 390×844 触屏按住验证
+node scripts/explore_game.mjs         # V2 新特性基线探针（车损/赛事规则/94 km/h）
+node scripts/explore_v2_home.mjs      # V2 车库/赛事模式/摄影棚面板探针
 node scripts/live_verify.mjs          # 线上 HTTPS 桌面 + 移动端验证
 ```
 

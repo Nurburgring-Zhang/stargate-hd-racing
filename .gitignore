@@ -9,6 +9,8 @@ scripts/*.mjs
 !scripts/verify_interactive.mjs
 !scripts/live_verify.mjs
 !scripts/mobile_touch2.mjs
+!scripts/explore_game.mjs
+!scripts/explore_v2_home.mjs
 
 # evidence: only publish the release evidence referenced by README
 evidence/*
