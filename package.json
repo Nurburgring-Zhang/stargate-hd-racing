@@ -4,6 +4,7 @@
   "type": "module",
   "description": "Reproducible verification probes for the StarGate World Tour V8 GitHub Pages release",
   "devDependencies": {
+    "playwright": "1.57.0",
     "playwright-core": "1.57.0"
   }
 }
