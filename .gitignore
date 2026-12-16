@@ -1,0 +1,7 @@
+node_modules/
+evidence/
+candidate*.html
+.acs/
+scripts/*.mjs
+__pycache__/
+*.pyc
