@@ -5,10 +5,10 @@
       "name": "page-ready-home",
       "ok": true,
       "detail": {
-        "title": "星门竞速 · 世界巡回赛 V8 | STARGATE",
+        "title": "星门竞速 · 世界巡回赛 V17 | STARGATE",
         "homeHidden": false,
         "loadHidden": true,
-        "metaDesc": "星门竞速 · 世界巡回赛 V8：单文件 3D 竞速网页游戏。140 辆赛车、66",
+        "metaDesc": "星门竞速 · 世界巡回赛 V17（V2 版）：单文件 3D 竞速网页游戏。140",
         "icon": "data:image/svg+xml,%3Csvg ",
         "vehicle": "流火",
         "station": "蒙扎 · 王园疾风",
@@ -23,7 +23,7 @@
       "name": "head-metadata",
       "ok": true,
       "detail": {
-        "desc": "星门竞速 · 世界巡回赛 V8：单文件 3D 竞速网页游戏。140 辆赛车、66",
+        "desc": "星门竞速 · 世界巡回赛 V17（V2 版）：单文件 3D 竞速网页游戏。140",
         "icon": "data:image/svg+xml,%3Csvg "
       }
     },
@@ -36,7 +36,7 @@
       "name": "car-switch",
       "ok": true,
       "detail": {
-        "clicked": "GT 002 B02绅蓝RWD 高速方肩运动轿车 · 熟练度",
+        "clicked": "GT 002 B02绅蓝RWD 高速五门掀背 · 熟练度 0",
         "vehicle": "绅蓝"
       }
     },
@@ -63,7 +63,7 @@
     {
       "name": "settings-panel",
       "ok": true,
-      "detail": "DRIVING SCHOOL设置与操作×驾驶辅助铺装赛道允许跟线和自动减速。越野和拉力由你掌舵，驶离橙旗过远会退回并停车"
+      "detail": "DRIVING SCHOOL设置与操作×赛事规则智能对手对手随车距和赛程平滑调整节奏。关闭后采用固定难度。单人挑战和计时"
     },
     {
       "name": "weather-cycle",
@@ -81,7 +81,7 @@
         "inspectState": {
           "overlay": false,
           "home": false,
-          "text": "DRIVING SCHOOL设置与操作×驾驶辅助铺装赛道允许跟线和自动减速。越野和拉力由你掌舵，驶离"
+          "text": "DRIVING SCHOOL设置与操作×赛事规则智能对手对手随车距和赛程平滑调整节奏。关闭后采用固定"
         },
         "afterInspect": {
           "overlay": false,
@@ -96,7 +96,7 @@
         "started": {
           "homeHidden": true,
           "hudHidden": false,
-          "timer": "00:00.06",
+          "timer": "00:00.14",
           "signal": "GO",
           "rank": "06"
         },
@@ -114,14 +114,14 @@
       "detail": {
         "speedSamples": [
           "23",
-          "48",
+          "47",
           "69"
         ],
         "s3": {
           "km": 69,
           "gear": "2",
-          "timer": "00:03.22",
-          "rank": "05",
+          "timer": "00:03.31",
+          "rank": "06",
           "progress": "0%"
         }
       }
@@ -131,11 +131,11 @@
       "ok": true,
       "detail": {
         "boost": {
-          "km": 78,
+          "km": 82,
           "gear": "2",
-          "timer": "00:05.65",
-          "rank": "05",
-          "nitro": "57.4782%"
+          "timer": "00:05.73",
+          "rank": "06",
+          "nitro": "58.2931%"
         }
       }
     },
@@ -143,9 +143,9 @@
       "name": "brake",
       "ok": true,
       "detail": {
-        "before": 78,
+        "before": 82,
         "afterBrake": {
-          "km": 20,
+          "km": 31,
           "gear": "1"
         }
       }
@@ -153,7 +153,7 @@
     {
       "name": "pause-overlay",
       "ok": true,
-      "detail": "PIT LANE暂停 · 蒙扎×皇家公园的长直道尽头是紧凑的减速弯，早刹车，顺势打开方向。当前进度00:07.59 星门 0/8 灵核 0/152%驾驶方式跟线"
+      "detail": "PIT LANE暂停 · 蒙扎×赛事规则智能对手对手随车距和赛程平滑调整节奏。关闭后采用固定难度。单人挑战和计时赛节奏固定。开启损伤影响操控碰撞始终留下可见车损"
     },
     {
       "name": "resume-race",

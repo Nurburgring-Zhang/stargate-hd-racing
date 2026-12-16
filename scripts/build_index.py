@@ -1,20 +1,21 @@
-"""Build the published interactive page (index.html) from the untouched attachment.
+"""Build the published interactive page (index.html) from the untouched V2 attachment.
 
-The original attachment is preserved byte-for-byte at:
-  StarGate-星门竞速-HD.html
+The original V2 attachment is preserved byte-for-byte at:
+  StarGate-星门竞速-V2.html
 
 The only change for index.html is additive <head> metadata (favicon,
 description, Open Graph/Twitter cards). All game code and assets stay
-byte-identical. The rebuild is hash-checked against the original attachment.
+byte-identical to the V2 attachment. The rebuild is hash-checked against
+the original attachment.
 """
 import hashlib
 import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-SRC = ROOT / "StarGate-星门竞速-HD.html"
+SRC = ROOT / "StarGate-星门竞速-V2.html"
 DST = ROOT / "index.html"
-ORIGINAL_SHA = "9e4544a7d159c81caf021d569801d723a71ebe04bd0c5f6a39f2a9c5cab8b3fb"
+ORIGINAL_SHA = "178674ddec5794faefa782fac510ad09ab38efab47d90cd55a49793b2d42869d"
 SITE_URL = "https://nurburgring-zhang.github.io/stargate-hd-racing/"
 
 FAVICON = (
@@ -24,11 +25,11 @@ FAVICON = (
     "%3Cpath fill='%23fff4d8' d='M27 20 46 9 28 39l8-18-10 5Z'/%3E%3C/svg%3E"
 )
 
-HEAD_EXTRA = f'''<meta name="description" content="星门竞速 · 世界巡回赛 V8：单文件 3D 竞速网页游戏。140 辆赛车、66 条赛道、天气与涂装调校、氮气与脉冲、10 车同场竞速，打开浏览器即可游玩。"/>
+HEAD_EXTRA = f'''<meta name="description" content="星门竞速 · 世界巡回赛 V17（V2 版）：单文件 3D 竞速网页游戏。140 辆赛车、66 条赛道、分区车损与损伤影响操控、智能对手、摄影棚、涂装调校与赛季挑战，打开浏览器即可游玩。"/>
 <link rel="icon" href="{FAVICON}"/>
 <meta property="og:type" content="website"/>
-<meta property="og:title" content="星门竞速 · 世界巡回赛 V8 | STARGATE"/>
-<meta property="og:description" content="打开即玩的单文件 3D 竞速游戏：140 辆赛车、66 条赛道、星门与灵核收集、天气切换与涂装调校。"/>
+<meta property="og:title" content="星门竞速 · 世界巡回赛 V17 | STARGATE"/>
+<meta property="og:description" content="打开即玩的单文件 3D 竞速游戏 V2：140 辆赛车、66 条赛道、分区车损、智能对手、星门合拍与摄影棚。"/>
 <meta property="og:url" content="{SITE_URL}"/>
 <meta property="og:image" content="{SITE_URL}screenshots/cover.jpg"/>
 <meta name="twitter:card" content="summary_large_image"/>
@@ -36,8 +37,8 @@ HEAD_EXTRA = f'''<meta name="description" content="星门竞速 · 世界巡回�
 
 REPLACEMENTS = [
     (
-        "<title>星门竞速 · 世界巡回赛 V8 | STARGATE</title>\n",
-        "<title>星门竞速 · 世界巡回赛 V8 | STARGATE</title>\n" + HEAD_EXTRA,
+        "<title>星门竞速 · 世界巡回赛 V17 | STARGATE</title>\n",
+        "<title>星门竞速 · 世界巡回赛 V17 | STARGATE</title>\n" + HEAD_EXTRA,
     ),
 ]
 
