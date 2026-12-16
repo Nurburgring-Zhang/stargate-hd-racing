@@ -1,0 +1,189 @@
+{
+  "file": "index.html",
+  "checks": [
+    {
+      "name": "page-ready-home",
+      "ok": true,
+      "detail": {
+        "title": "星门竞速 · 世界巡回赛 V8 | STARGATE",
+        "homeHidden": false,
+        "loadHidden": true,
+        "metaDesc": "星门竞速 · 世界巡回赛 V8：单文件 3D 竞速网页游戏。140 辆赛车、66",
+        "icon": "data:image/svg+xml,%3Csvg ",
+        "vehicle": "流火",
+        "station": "蒙扎 · 王园疾风",
+        "event": "单站竞速",
+        "canvas": [
+          1440,
+          900
+        ]
+      }
+    },
+    {
+      "name": "head-metadata",
+      "ok": true,
+      "detail": {
+        "desc": "星门竞速 · 世界巡回赛 V8：单文件 3D 竞速网页游戏。140 辆赛车、66",
+        "icon": "data:image/svg+xml,%3Csvg "
+      }
+    },
+    {
+      "name": "cars-panel-open",
+      "ok": true,
+      "detail": "140 辆赛车 / 7 个级别选择赛车×业余高手顶尖专业大师Hypercar原型车同底盘20 辆GT 001 B01流火"
+    },
+    {
+      "name": "car-switch",
+      "ok": true,
+      "detail": {
+        "clicked": "GT 002 B02绅蓝RWD 高速方肩运动轿车 · 熟练度",
+        "vehicle": "绅蓝"
+      }
+    },
+    {
+      "name": "livery-panel",
+      "ok": true,
+      "detail": "PAINT STUDIO涂装 · 绅蓝× 原厂 熔岩红 电光蓝 冰川银 赛车绿 熏紫 太阳橙 香槟金 月光白 石墨黑 青"
+    },
+    {
+      "name": "tune-panel",
+      "ok": true,
+      "detail": "ENGINEERING绅蓝 · 调校升级×均衡弯道极速通用传动和轮胎设置转向与轮胎转入 320 ms · 回正 200 "
+    },
+    {
+      "name": "routes-panel",
+      "ok": true,
+      "detail": "WORLD TOUR / 66 ROUTES选择赛道×场地竞速 (18)拉力赛段 (18)场地越野 (18)传奇长途 ("
+    },
+    {
+      "name": "mode-panel",
+      "ok": true,
+      "detail": "RACE FORMAT赛事模式×当前赛道：蒙扎 · 场地竞速 · 标准场地 · 5.793 km · 柏油赛事设定赛事类"
+    },
+    {
+      "name": "settings-panel",
+      "ok": true,
+      "detail": "DRIVING SCHOOL设置与操作×驾驶辅助铺装赛道允许跟线和自动减速。越野和拉力由你掌舵，驶离橙旗过远会退回并停车"
+    },
+    {
+      "name": "weather-cycle",
+      "ok": true,
+      "detail": {
+        "w0": "干地",
+        "w1": "降雨",
+        "w2": "干地"
+      }
+    },
+    {
+      "name": "inspect-enter-exit",
+      "ok": true,
+      "detail": {
+        "inspectState": {
+          "overlay": false,
+          "home": false,
+          "text": "DRIVING SCHOOL设置与操作×驾驶辅助铺装赛道允许跟线和自动减速。越野和拉力由你掌舵，驶离"
+        },
+        "afterInspect": {
+          "overlay": false,
+          "homeHidden": false
+        }
+      }
+    },
+    {
+      "name": "race-started",
+      "ok": true,
+      "detail": {
+        "started": {
+          "homeHidden": true,
+          "hudHidden": false,
+          "timer": "00:00.06",
+          "signal": "GO",
+          "rank": "06"
+        },
+        "signals": [
+          "3",
+          "2",
+          "1",
+          "GO"
+        ]
+      }
+    },
+    {
+      "name": "throttle-drive",
+      "ok": true,
+      "detail": {
+        "speedSamples": [
+          "23",
+          "48",
+          "69"
+        ],
+        "s3": {
+          "km": 69,
+          "gear": "2",
+          "timer": "00:03.22",
+          "rank": "05",
+          "progress": "0%"
+        }
+      }
+    },
+    {
+      "name": "steer-nitro",
+      "ok": true,
+      "detail": {
+        "boost": {
+          "km": 78,
+          "gear": "2",
+          "timer": "00:05.65",
+          "rank": "05",
+          "nitro": "57.4782%"
+        }
+      }
+    },
+    {
+      "name": "brake",
+      "ok": true,
+      "detail": {
+        "before": 78,
+        "afterBrake": {
+          "km": 20,
+          "gear": "1"
+        }
+      }
+    },
+    {
+      "name": "pause-overlay",
+      "ok": true,
+      "detail": "PIT LANE暂停 · 蒙扎×皇家公园的长直道尽头是紧凑的减速弯，早刹车，顺势打开方向。当前进度00:07.59 星门 0/8 灵核 0/152%驾驶方式跟线"
+    },
+    {
+      "name": "resume-race",
+      "ok": true,
+      "detail": {
+        "btn": true,
+        "open": false,
+        "hud": true
+      }
+    },
+    {
+      "name": "exit-to-home",
+      "ok": true,
+      "detail": {
+        "btn": true,
+        "open": false,
+        "homeHidden": false
+      }
+    },
+    {
+      "name": "no-page-errors",
+      "ok": true,
+      "detail": []
+    },
+    {
+      "name": "no-external-requests",
+      "ok": true,
+      "detail": []
+    }
+  ],
+  "errors": [],
+  "external": []
+}

@@ -1,0 +1,9 @@
+{
+  "name": "stargate-hd-racing-verify",
+  "private": true,
+  "type": "module",
+  "description": "Reproducible verification probes for the StarGate World Tour V8 GitHub Pages release",
+  "devDependencies": {
+    "playwright-core": "1.57.0"
+  }
+}
