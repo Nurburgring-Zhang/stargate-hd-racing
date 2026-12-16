@@ -89,7 +89,7 @@ python -m http.server 8080
 - **手机端（Firefox 390×844，`pointer:coarse` 触屏上下文）**：无横向溢出（`scrollWidth = innerWidth = 390`）；车库与赛道面板完整可用；进入比赛后底部触屏按键显示（`flex`）且 HUD 显示「车损 无损」分区；触屏油门按住 2.0 秒达 `46 km/h`（1 挡，`gas pressed`），暂停按钮可打开 PIT LANE 面板，`pageerror=0`。无头环境用合成 `pointerdown` 验证按住逻辑（测试桩跳过合成 `pointerId` 的 `setPointerCapture` 限制），真实设备使用浏览器原生指针捕获。
 - **Chromium 无头（1440×900）**：V2 首页加载 `ready=true` 耗时约 `3 s`，页面错误 0；本机 headless Chromium 在进入长时间比赛会话后出现页面目标丢失（环境级 GPU 会话不稳定，V1/V0 同样复现），因此长时玩法与截图验收使用 Firefox WebGL2 完成。
 - **构建可复现**：`python -X utf8 scripts/build_index.py index.html` 退出码 0，重建产物 SHA-256 与已发布 `index.html` 一致（`a3252eb1…a6e4`）。
-- **线上 GitHub Pages（HTTPS）**：见下方复跑验证；独立复核记录见交付说明。
+- **线上 GitHub Pages（HTTPS，V2）**：`scripts/live_verify.mjs` 实测首页 HTTP 200、加载 `16.5 s`（24 MB 单文件，受网络与机器负载波动）、`pageerror=0`、外部请求 `0`；车库选择面板显示 140 辆赛车；`W` 2.8 秒 + `Shift` 1.2 秒达 `88 km/h`（3 挡，计时 `00:04.02`，第 6 名）；`Esc` 暂停面板展示 V2「赛事规则」并可「继续驾驶」恢复；390×844 触屏上下文无横向溢出，触屏油门按住 2.0 秒达 `46 km/h`。线上 `index.html`（24,105,807 B）与原附件 URL（24,104,642 B）的 SHA-256 均与仓库文件一致。
 
 ### 复跑验证
 

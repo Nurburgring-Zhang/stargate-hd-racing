@@ -2,20 +2,20 @@
   "url": "https://nurburgring-zhang.github.io/stargate-hd-racing/",
   "desktop": {
     "httpStatus": 200,
-    "loadMs": 8175,
+    "loadMs": 16504,
     "carsPanel": {
       "open": true,
       "has140": true
     },
     "driving": {
-      "km": 91,
+      "km": 88,
       "gear": "3",
-      "timer": "00:04.07",
-      "rank": "05"
+      "timer": "00:04.02",
+      "rank": "06"
     },
     "pause": {
       "open": true,
-      "text": "PIT LANE暂停 · 蒙扎×皇家公园的长直道尽头是紧凑的减速弯，早刹车，顺势打开方向。当前进度00:04.17 星门"
+      "text": "PIT LANE暂停 · 蒙扎×赛事规则智能对手对手随车距和赛程平滑调整节奏。关闭后采用固定难度。单人挑战和计时赛节奏固"
     },
     "resumed": true,
     "afterResume": {
@@ -36,7 +36,7 @@
       "hudHidden": false
     },
     "drive": {
-      "km": 44,
+      "km": 46,
       "gear": "1",
       "cls": "gas pressed"
     },
