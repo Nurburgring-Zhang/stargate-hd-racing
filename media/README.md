@@ -14,7 +14,7 @@
 | --- | --- |
 | `career/01-home-career.jpg` | V19.13 车库首页，竞速生涯 / 地狱赛事双模式切换 |
 | `career/02-event-modes.jpg` | 赛事模式面板：地狱赛事入口、越野远征、赛事设定、单站竞速、特殊挑战、锦标赛入口 |
-| `career/03-event-modes-challenges.jpg` | 赛事模式向下滚动：星门合拍等特殊挑战与 27 座巡回锦标赛 |
+| `career/03-event-modes-challenges.jpg` | 赛事模式向下滚动：CUP 13–27 锦标赛列表（场地越野、传奇长途、荒野穿越、极限爬山） |
 | `career/04-track-categories.jpg` | 选择赛道：六类赛道及数量（18/18/18/3/12/12） |
 
 ### garage/ — 九级赛车与调校操控（7）
