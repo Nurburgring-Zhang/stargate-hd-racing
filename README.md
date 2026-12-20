@@ -69,8 +69,9 @@
 | [01-career-race.mp4](media/videos/01-career-race.mp4) | 竞速生涯 · 蒙扎：发车、W 加速、F 氮气、转向追车、暂停面板 | 16.9 s | ![poster](media/videos/posters/01-career-race-poster.jpg) |
 | [02-hell-combat.mp4](media/videos/02-hell-combat.mp4) | 地狱赛事 · 夜港断流：环线选择、武器装配、连发机枪击毁、Q 切换、G 完美格挡 | 29.3 s | ![poster](media/videos/posters/02-hell-combat-poster.jpg) |
 | [03-garage-tuning-tour.mp4](media/videos/03-garage-tuning-tour.mp4) | 九级赛车：Hypercar / 原型车 / F1 / E1 切换，调校升级与操控调节四预设 | 21.2 s | ![poster](media/videos/posters/03-garage-tuning-tour-poster.jpg) |
+| [trailer-stargate-v19.13-720p.mp4](promo/assets/trailer-stargate-v19.13-720p.mp4) | **宣推成片**：实机剪辑 + 模式卡 + 九级车库 + DRIVER SETUP + 原创电子配乐 | 43.4 s | ![poster](promo/assets/trailer-poster.jpg) |
 
-**线上观看/下载**：点击上方文件名即可播放或下载；录屏为 1280×720、30 fps、H.264 MP4（无声，避免浏览器头自动播放限制）。完整截图与录像索引见 **[media/README.md](media/README.md)**（36 张精选截图 + 3 段实机录像）。
+**线上观看/下载**：点击上方文件名即可播放或下载；实机录屏为 1280×720、30 fps、H.264 MP4（无声）；宣推成片含原创合成配乐（AAC 立体声）。完整截图与录像索引见 **[media/README.md](media/README.md)**（36 张精选截图 + 3 段实机录像）；宣推主视觉、竖版/方形海报与全套中英文发布文案见 **[promo/README.md](promo/README.md)**。
 
 ## ⌨️ 操作速查
 

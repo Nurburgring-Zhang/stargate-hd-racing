@@ -1,0 +1,111 @@
+# V19.13 验证记录（2026-12-21）
+
+所有结果均为本次实际运行所得；复跑脚本与原始 JSON 位于工作机 `D:\stargate-release-20261221\probe\` 与 `evidence\`（不随仓库分发，以免与媒体混淆）。
+
+## 1. 文件身份
+
+| 项目 | 值 |
+| --- | --- |
+| 源文件 | `StarGate-V19.13(竞速生涯+地狱赛事).html` |
+| 大小 | 35,221,504 字节 |
+| SHA-256 | `9b8fa79c5dcedc849ae2f031a986cb9aa7354cb81aad4af4b067f90d7cdbf745` |
+| 仓库 `index.html` | 与源文件逐字节一致（复制后重新计算 SHA-256 相同） |
+| GitHub `main` | 提交 `4fa3108c2cec4e340525c8014f4cd09fcc598f8b`（Release V19.13 career and hell racing with media） |
+| GitHub Pages | 构建状态 `built`，匿名 HTTPS 拉取首页 35,221,504 B，SHA-256 一致 |
+| ModelScope 创空间 | `Nurburgring/stargate-hd-racing`，`static`，`public`，状态 `Running`；独立域名 `https://nurburgring-stargate-hd-racing.ms.show` 实测返回 35,221,504 B，SHA-256 一致 |
+| ModelScope 网页提交 | `8fb163d9`（README + 10 张截图）→ `3f7b7dcb`（index.html）→ 重新部署 `2026-12-21 01:32` 完成，标题/描述已更新为 V19.13 |
+
+## 2. 内容事实核对（来自游戏内 UI/DOM，不是推测）
+
+- 选车面板：`160 辆赛车 / 9 个级别`；逐级点击统计可见卡片数 `evidence/car-counts.json`：
+  `业余 20、高手 20、顶尖 20、专业 20、大师 20、Hypercar 20、原型车 20、F1 10、E1 10`，合计 160。
+- 选赛道面板六个常规标签：`场地竞速18、拉力赛段18、场地越野18、传奇长途3、荒野穿越12、极限爬山12`，合计 81；选地狱模式后出现第七标签 `地狱环线6`，总标题显示 `87 ROUTES`。
+- 六条地狱环线名称/长度/特征从 `SGArenas194` 实际数据与选赛道面板核对：夜港断流 2.320 km、赤焰熔炉 2.738 km、冰脊回旋 2.666 km、翡翠涡心 2.120 km、霜叶矛尖 2.927 km、天穹裂隙 3.241 km。
+- 武器装配面板实际装备 22 件，扫描源码 `weapon()` 定义 22 条；分类与 UI 截图 `media/screenshots/hell/25…27` 一致。
+- 地狱规则/积分/防御数值直接读自游戏内说明（`十车规则与积分`、`tips197`）与实机 HUD，见 `docs/GAMEPLAY.md`。
+
+## 3. 本地实测（Playwright Firefox headless，WebGL2）
+
+### 3.1 桌面 1440×900 / 1600×1000
+
+- 加载 `window.ready === true` 约 3.7 s（单次实测，随机器负载波动）；控制台/页面错误 0，外部请求 0。
+- **竞速生涯**（`probe_modes.mjs`，1440×900）：
+  - 首页文案包含「竞速生涯」「赛事模式」「开始比赛」；点击开始后 `3 / 2 / 1 / GO`，计时从 `00:00.02` 起。
+  - 按住 W 4 秒：速度 `17 → 37 → 61 → 79 km/h`；继续加速/氮气到 `96 km/h`（计时 `00:05.28`，第 6 名）。
+- **地狱赛事**（同探针 + `capture_media.mjs`）：
+  - 点击「地狱赛事」后车库文案变为 `武器装配`、`十车混战`、`挂点 3/3 载荷 6/6`、`开始出战`；`aria-pressed=true`。
+  - 武器装配面板显示 `载荷 6 / 6`、`挂点 3/3 · 耐久 153 · 护盾 69 · 装甲 20% · 动力 96%`；默认已装 01 连发机枪、02 火箭弹、03 装甲尖刺。
+  - 进入夜港断流实战，按住 W+E：HUD 状态从 `保护 … 击毁 0 (+0)` 变为 `敌车 越岭 · 击毁 2 (+10)`、`瞄准车头前方 · 击毁 5 (+25)`（探针实测 5 车 +25）。
+  - 按 Q：HUD 武器名从 `连发机枪` 变为 `火箭弹 5/6`（之后回到机枪）；按 G：`hftimer1911=格挡`、`hfstate=完美格挡窗口 · 1.3 s`、护盾条宽度变化；录屏后段 `减伤 80% · 0.7 s`。
+  - 1600×1000 截图采集时同一地狱流程状态记录：`timer=格挡 / state=完美格挡窗口 · 1.3 s / health=耐 148 盾 9 / kit=火箭弹 5/6 / rank=02 / km=135 / time=00:10.03`（`evidence/screenshot-hell-state.json`）。
+- **探针说明**：早期 `probe_modes.mjs` 中两条自写断言因匹配词过窄（只认「开火/冷却」等字样，实际 HUD 文案为「敌车 XX · 击毁 n (+5n)」与防御倒计时）报 FAIL；同一轮原始数据已经显示击毁 5 (+25)、Q 切火箭弹。随后用 `screenshot-hell-state.json`、`ms_guard_debug.mjs` 与上线验证脚本复核了 G 按下后的实际 HUD 状态，最终判定以实际状态为准，保留原始探针 JSON 供审计。
+
+### 3.2 本地录屏记录（`evidence/video-recording-log*.json`）
+
+- `01-career-race`：W 2.4 s 后速度 47 km/h、N₂O 68.95%；按住 F 1.6 s 后 80 km/h、N₂O 53.67%；结束 159 km/h、`00:10.41`、第 5 名、车损「无损」。
+- `02-hell-combat`：E 连射过程出现 `击毁 1 (+5)`、`击毁 2 (+10)`，名次从第 6 升至第 1 附近；Q 后 `kit=火箭弹 5/6`；G 后 `hftimer1911=格挡`、`hfstate=减伤 80% · 0.7 s`。
+- `03-garage-tuning-tour`：Hypercar→原型车→F1→E1 切换、调校升级、DRIVER SETUP 预设切换（可控甩尾→稳定巡航→标准），结束处于 `DRIVER SETUP 转向与轮胎`，`active=标准`。
+- 三段均 0 页面错误。
+
+### 3.3 手机竖屏 390×844 触屏（独立打开 HTML）
+
+- `scrollWidth = innerWidth = 390`，`matchMedia('(pointer:coarse)') = true`，无横向溢出。
+- 触屏油门按住 2.2 s：`km=50`、`timer=00:03.27`、按钮 `gas pressed`；0 页面错误。
+- 地狱模式触屏截图可见：驾驶滑杆、油门/制动/氮气与攻击/防御/换武器圆形按钮（`media/screenshots/mobile/36-mobile-hell-race.jpg`）。
+- 注意：这是直接打开游戏 HTML 的结果；经 ModelScope 展示页外框时见 §4.3。
+
+## 4. 线上验证（匿名，无 Cookie，Firefox headless）
+
+脚本：`probe/live_both.mjs`；原始 JSON：`evidence/live-verification.json`。
+
+### 4.1 GitHub Pages — ✅ 通过
+
+- `https://nurburgring-zhang.github.io/stargate-hd-racing/` 返回 V19.13 原文件，35,221,504 B，SHA-256 一致；Pages API `status=built`，构建 run `50656035169` 成功。
+- 匿名桌面 1440×900：
+  - **竞速生涯 PASS**：首页 V19.13 就绪；发车计时 `00:00.00`→`00:04.60`；按住 W 3.4 s 速度升至 87 km/h，按住 F 1.1 s 氮气槽从 61.70%（此处记录为采样时值）继续推进，名次第 06；Esc 暂停打开。
+  - **地狱赛事 PASS**：车库出现 `武器装配`/`十车混战`；按住 W+E 6–7 s 实测 **击毁 3 辆（+15 分）**；Q 后 HUD `火箭弹 6/6`；G 后 `hftimer1911=格挡`、`hfstate=减伤 80% · 1.3 s`；`pageerror=0`、外部请求 `0`、失败请求 `0`。
+- 匿名手机 390×844（`hasTouch`，`pointer:coarse=true`）：
+  - **PASS**：`innerWidth=390 / scrollWidth=390`；点击地狱赛事后车库出现武器相关入口；点击开始出战并按住触屏油门 2.2 s：`49 km/h`、`00:04.43`、`gas pressed`；`pageerror=0`。
+  - 线上截图：`evidence/live-github-career.png`、`live-github-hell.png`、`live-github-mobile-hell.png`。
+
+### 4.2 ModelScope 创空间 — ✅ 桌面通过
+
+- 公开页 `https://www.modelscope.cn/studios/Nurburgring/stargate-hd-racing`：匿名 HTTP 200；标题/描述/README 已变为 V19.13；页面 SSR 包含 `160 辆`、`地狱赛事`、`v19.13-hero-career.jpg` 等；管理接口 `/api/v1/studio/Nurburgring/stargate-hd-racing`：`Status=Running`、`SdkType=static`、`Visibility=5`、`DeployedTime=1797787919`、`FailedMessage=""`。
+- 独立域名 `https://nurburgring-stargate-hd-racing.ms.show`（带 iframe 请求头避免 302）：HTTP 200，35,221,504 B，SHA-256 与源文件一致。
+- 匿名桌面 1440×900（从公开页进入，真实 iframe 内运行）：
+  - **竞速生涯 PASS**：iframe `window.ready=true`；发车后计时到 `00:04.54`，W 3.4 s + F 1.1 s 达 86 km/h、氮气 61.47%；Esc 暂停打开。
+  - **地狱赛事 PASS**：车库出现 `武器装配`/`十车混战`；按住 W+E 实测 **击毁 3 辆（+15 分）**；Q 后 `火箭弹 6/6`；按住 G 后 `hftimer1911=格挡`、`hfstate=完美格挡窗口 · 1.3 s`；`pageerror=0`、游戏 iframe 外部请求 `0`、失败请求 `0`。
+
+### 4.3 已知限制：ModelScope 展示页的手机外框
+
+- 用 390×844 触屏上下文访问 ModelScope 公开页时，ModelScope 外层展示页给游戏 iframe 的尺寸是 **1276×756**（不是 390 宽），iframe 内 `pointer:coarse=false`、`#touch` 的 `display:none`。即：**模型本身的独立页面在手机上触屏控件工作正常（§3.3 与 §4.1 GitHub Pages 手机 PASS），但经 ModelScope 展示页外框时不会触发手机布局**。
+- 这是 ModelScope 展示页外框行为，不是游戏代码缺陷；发布文件未作任何修改。**手机用户建议打开 GitHub Pages 直链**：`https://nurburgring-zhang.github.io/stargate-hd-racing/`；电脑用户两个入口均可。
+- 该限制如实登记，未标记为通过。
+
+## 5. 媒体验证
+
+- `media/screenshots/`：36 张 JPEG（`evidence/screenshots-manifest.json` 记录路径/说明/字节数；`errors=0`）。
+- `media/videos/`：3 段 MP4（ffprobe 实测）：
+
+| 文件 | 编码 | 分辨率 | 平均帧率 | 时长 | 大小 |
+| --- | --- | --- | --- | --- | --- |
+| 01-career-race.mp4 | h264 | 1280×720 | 30/1 | 16.8667 s | 8,247,703 B |
+| 02-hell-combat.mp4 | h264 | 1280×720 | 30/1 | 29.3000 s | 13,025,981 B |
+| 03-garage-tuning-tour.mp4 | h264 | 1280×720 | 30/1 | 21.2000 s | 2,108,345 B |
+
+- 原始录屏（`probe/raw_videos/*.webm`）保留在本地以便复核；发布版仅做无损前后裁剪与 H.264 转码。
+- 说明：录屏无声（Playwright 截屏不采集音频）；如需要带解说/配乐的宣传片，见 `promo/`。
+
+## 6. 复跑命令（本机）
+
+```powershell
+# 本地功能与双模式探针（1440×900）
+node D:\stargate-release-20261221\probe\probe_modes.mjs
+# 生产 36 张截图到 repo\media\screenshots
+node D:\stargate-release-20261221\probe\capture_media.mjs
+# 录制 3 段 1280×720 原始 WebM
+node D:\stargate-release-20261221\probe\record_videos.mjs
+node D:\stargate-release-20261221\probe\record_clip3.mjs
+# 线上两个平台匿名桌面 + GitHub Pages 手机验证
+node D:\stargate-release-20261221\probe\live_both.mjs
+```
