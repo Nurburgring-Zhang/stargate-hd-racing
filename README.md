@@ -9,6 +9,7 @@
 - [GitHub Pages（桌面/手机独立页面）](https://nurburgring-zhang.github.io/stargate-hd-racing/)
 - [Hugging Face Space 镜像（海外，直接应用地址）](https://nurburgring-stargate-hd-racing.static.hf.space/) — 如从 HF 外层页面遇到下载提示，请用此直链或 GitHub Pages。
 - 离线运行：下载仓库根目录 [`index.html`](index.html) 或 [Release v19.13](https://github.com/Nurburgring-Zhang/stargate-hd-racing/releases/tag/v19.13) 的 `index.html` 附件双击打开即可（单个 HTML 内嵌全部代码、模型、贴图与音效）。
+- 反馈与讨论：[GitHub Discussions #1 · V19.13 发布公告](https://github.com/Nurburgring-Zhang/stargate-hd-racing/discussions/1)。
 
 [![ModelScope Studio](https://img.shields.io/badge/ModelScope_Studio-在线试玩-624aff?style=for-the-badge)](https://www.modelscope.cn/studios/Nurburgring/stargate-hd-racing)
 [![GitHub Pages](https://img.shields.io/badge/GitHub_Pages-在线试玩-1f6feb?style=for-the-badge)](https://nurburgring-zhang.github.io/stargate-hd-racing/)

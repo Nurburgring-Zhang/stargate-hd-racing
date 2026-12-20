@@ -17,6 +17,8 @@
 | GitHub Release | `v19.13`（2026-12-20T17:50:18Z 发布），11 个附件：离线 `index.html`、3 段实机录像、43.4 s 宣传片、5 张宣推海报；链接 `https://github.com/Nurburgring-Zhang/stargate-hd-racing/releases/tag/v19.13` |
 | Hugging Face Space | `Nurburgring/stargate-hd-racing`，`sdk: static`，public，API `runtime.stage=RUNNING`；`https://nurburgring-stargate-hd-racing.static.hf.space/` 匿名可玩；原文件以 `stargate-v19.13.html` 存储，`resolve/main/stargate-v19.13.html` 实测 35,221,504 B、SHA-256 一致；根 `index.html` 为 1.78 KB 引导页（静态 CDN 对大 HTML 附件化问题的绕行，仅 HF 镜像需要） |
 | GitHub 推广提交 | `8787fa6`（验证记录 + 宣推物料：海报、43.4 s 宣传片、原创配乐、全部中英文文案） |
+| GitHub Discussions | 已启用并发布 Announcement #1：`https://github.com/Nurburgring-Zhang/stargate-hd-racing/discussions/1`（匿名 HTTP 200，含 V19.13 宣推正文、主视觉、玩法与反馈入口） |
+| ModelScope 标签 | Studio 标签更新为 `Three.js`、`WebGL`、`3D游戏`、`竞速`；`GET /api/v1/studio/Nurburgring/stargate-hd-racing` 返回 `Status=Running`、`Tags` 四项，保存请求 PUT 200 |
 
 ## 2. 内容事实核对（来自游戏内 UI/DOM，不是推测）
 

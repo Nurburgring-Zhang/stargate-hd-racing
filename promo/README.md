@@ -11,6 +11,7 @@
 | ModelScope 魔搭创空间（国内） | https://www.modelscope.cn/studios/Nurburgring/stargate-hd-racing | ✅ Running / public / static，原文件，SHA-256 一致 |
 | GitHub 仓库 | https://github.com/Nurburgring-Zhang/stargate-hd-racing | ✅ V19.13，文档/截图/录像/宣推物料齐全 |
 | GitHub Release v19.13 | https://github.com/Nurburgring-Zhang/stargate-hd-racing/releases/tag/v19.13 | ✅ 已发布（非草稿），11 个附件 |
+| GitHub Discussions #1（发布公告与反馈帖） | https://github.com/Nurburgring-Zhang/stargate-hd-racing/discussions/1 | ✅ 已发布 Announcement，公开可访问 |
 | Hugging Face Space（海外镜像） | https://nurburgring-stargate-hd-racing.static.hf.space/（直接应用地址） | ✅ RUNNING / public / static；原文件字节一致，匿名浏览器可玩。外层 Space 页如遇下载提示请用直链 |
 
 ## 2. 视觉物料（`promo/assets/`）
@@ -54,6 +55,8 @@
 | 2026-12-21 01:20 | GitHub `Nurburgring-Zhang` | 替换仓库为 V19.13（`index.html` 35,221,504 B）、清理旧 V2 文件、加入 36 图 3 视频与文档；提交 `4fa3108` | ✅ 推送 `main`；Pages 构建 `50656035169` 成功，匿名拉取 SHA-256 一致 | `evidence/live-verification.json`、`docs/VERIFICATION.md` |
 | 2026-12-21 01:49 | GitHub | 新增 `docs/VERIFICATION.md` 与整套 `promo/`；提交 `8787fa6` | ✅ 已推送 | Git 历史 |
 | 2026-12-21 01:50 | GitHub Releases | 创建 `v19.13`，附 `index.html`、3 段实拍、宣传片、5 张海报共 11 个附件；更新仓库描述/主页/话题 | ✅ https://github.com/Nurburgring-Zhang/stargate-hd-racing/releases/tag/v19.13 | `gh release view v19.13`（isDraft=false，11 assets） |
+| 2026-12-21 02:03 | GitHub `Nurburgring-Zhang` | 启用 Discussions，在 Announcements 发布 V19.13 发布公告与反馈帖（配主视觉、三入口、Release、宣传片、玩法/验证文档、征集反馈） | ✅ https://github.com/Nurburgring-Zhang/stargate-hd-racing/discussions/1 （匿名 HTTP 200） | GraphQL `createDiscussion` 返回 `number=1` |
+| 2026-12-21 02:01 | ModelScope `Nurburgring` | Studio 基础信息增加标签 `Three.js`、`WebGL`、`3D游戏`、`竞速`，提升站内可检索性 | ✅ PUT 200；管理接口返回 `Tags=[...]`、`Status=Running` | `evidence/ms-tags.json` |
 | 2026-12-21 01:26–01:32 | ModelScope `Nurburgring`（张弛） | 更新标题/描述为 V19.13；上传 README、10 张精选截图（提交 `8fb163d9`）、`index.html`（提交 `3f7b7dcb`）；确认重新部署 | ✅ 01:32 状态 Running；独立域名返回 35,221,504 B，SHA-256 一致 | `docs/VERIFICATION.md` §4.2；`evidence/live-verification.json` |
 | 2026-12-21 01:55–01:59 | Hugging Face `Nurburgring`（张弛） | 创建公开 static Space；上传原文件为 `stargate-v19.13.html` + 引导页 `index.html` + README；修正 LFS 属性使小引导页内联 | ✅ RUNNING；直链匿名试玩通过（竞速/氮气/暂停；地狱击毁 3 辆 +15、Q 切火箭；G 防御独立验证）；`resolve` 原文件 SHA-256 一致 | `evidence/live-huggingface.json`、`evidence/live-hf-guard-debug.json`、`docs/VERIFICATION.md` §4.4 |
 
