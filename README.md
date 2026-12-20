@@ -17,6 +17,15 @@
 
 ![星门竞速 V19.13 车库首页](media/screenshots/career/01-home-career.jpg)
 
+## 🎬 主展示视频
+
+[![主展示视频：地狱赛事越野狂战与武器展示（02:00，点击播放）](media/videos/posters/main-showcase-poster.jpg)](media/videos/main-showcase.mp4)
+
+▶ **[点击播放主展示视频（main-showcase.mp4，120.7 秒，960×544，H.264 + AAC，含旁白字幕与配乐）](media/videos/main-showcase.mp4)**
+也可在 [ModelScope 项目主页](https://www.modelscope.cn/studios/Nurburgring/stargate-hd-racing)、[Hugging Face Space](https://huggingface.co/spaces/Nurburgring/stargate-hd-racing) 或 [Release v19.13](https://github.com/Nurburgring-Zhang/stargate-hd-racing/releases/tag/v19.13) 观看／下载。
+
+> 说明：本片为用户提供并指定为主展示视频（源文件 29,084,709 B，SHA-256 `9AB8A1BFF831B862648BBABF00E0AB45211DD6143CF106298EC2E33D511CC7FF`，原样入库）。片中口播的「一百四十辆赛车／八十多条赛道」为早期版本数据；当前 **V19.13 实际为 160 辆 / 9 级、81 条常规路线 + 6 条地狱环线**，最新规格与实机画面以本页文档、36 张截图及下方 3 段 V19.13 实录为准。
+
 ## 🎮 两种模式，一分钟选你想要的
 
 | | **竞速生涯** | **地狱赛事** |
@@ -64,16 +73,17 @@
 | --- | --- |
 | ![拉力赛段](media/screenshots/tracks/13-rally-home.jpg) | ![地狱环线](media/screenshots/hell/28-hell-arenas.jpg) |
 
-## 🎬 实机录像（全部为 V19.13 真实运行画面，无后期特效）
+## 🎬 视频合集（主展示视频 + V19.13 实录 + 宣推成片）
 
 | 录像 | 内容 | 时长 | 封面 |
 | --- | --- | --- | --- |
+| [main-showcase.mp4](media/videos/main-showcase.mp4) | **主展示视频（用户提供）**：地狱赛事越野混战、武器装配与追踪、经典竞速/拉力/曼岛 TT/绿色地狱等旁白展示；含字幕与配乐 | 120.7 s | ![poster](media/videos/posters/main-showcase-poster.jpg) |
 | [01-career-race.mp4](media/videos/01-career-race.mp4) | 竞速生涯 · 蒙扎：发车、W 加速、F 氮气、转向追车、暂停面板 | 16.9 s | ![poster](media/videos/posters/01-career-race-poster.jpg) |
 | [02-hell-combat.mp4](media/videos/02-hell-combat.mp4) | 地狱赛事 · 夜港断流：环线选择、武器装配、连发机枪击毁、Q 切换、G 完美格挡 | 29.3 s | ![poster](media/videos/posters/02-hell-combat-poster.jpg) |
 | [03-garage-tuning-tour.mp4](media/videos/03-garage-tuning-tour.mp4) | 九级赛车：Hypercar / 原型车 / F1 / E1 切换，调校升级与操控调节四预设 | 21.2 s | ![poster](media/videos/posters/03-garage-tuning-tour-poster.jpg) |
 | [trailer-stargate-v19.13-720p.mp4](promo/assets/trailer-stargate-v19.13-720p.mp4) | **宣推成片**：实机剪辑 + 模式卡 + 九级车库 + DRIVER SETUP + 原创电子配乐 | 43.4 s | ![poster](promo/assets/trailer-poster.jpg) |
 
-**线上观看/下载**：点击上方文件名即可播放或下载；实机录屏为 1280×720、30 fps、H.264 MP4（无声）；宣推成片含原创合成配乐（AAC 立体声）。完整截图与录像索引见 **[media/README.md](media/README.md)**（36 张精选截图 + 3 段实机录像）；宣推主视觉、竖版/方形海报与全套中英文发布文案见 **[promo/README.md](promo/README.md)**。
+**线上观看/下载**：点击上方文件名即可播放或下载；主展示视频为 960×544、约 29.7 fps、120.7 秒、H.264 + AAC 单声道（含旁白字幕）；V19.13 实录为 1280×720、30 fps、H.264 MP4（无声）；宣推成片含原创合成配乐（AAC 立体声）。完整截图与录像索引见 **[media/README.md](media/README.md)**（36 张精选截图 + 主展示视频 + 3 段 V19.13 实录 + 宣推成片）；宣推主视觉、竖版/方形海报与全套中英文发布文案见 **[promo/README.md](promo/README.md)**。
 
 ## ⌨️ 操作速查
 
@@ -106,7 +116,7 @@
 ├── media/
 │   ├── README.md             # 媒体清单与说明
 │   ├── screenshots/          # 36 张截图，按 career/garage/tracks/racing/hell/mobile 分类
-│   └── videos/               # 3 段实机录像（MP4）+ posters/ 封面帧
+│   └── videos/               # 主展示视频 + 3 段 V19.13 实录（MP4）+ posters/ 封面帧
 └── promo/                    # 宣推物料：文案、海报、短视频与发布清单
 ```
 

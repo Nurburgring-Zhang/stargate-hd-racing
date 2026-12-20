@@ -2,7 +2,7 @@
 
 所有媒体均集中在 `media/` 下，仓库其余位置不再散落截图或视频文件。
 
-- **来源**：全部来自 `index.html`（`StarGate-V19.13(竞速生涯+地狱赛事).html`，SHA-256 `9b8fa79c5dcedc849ae2f031a986cb9aa7354cb81aad4af4b067f90d7cdbf745`）在本地 Firefox/WebGL2 的真实运行。
+- **来源**：36 张截图、3 段 V19.13 实录与宣推成片来自 `index.html`（`StarGate-V19.13(竞速生涯+地狱赛事).html`，SHA-256 `9b8fa79c5dcedc849ae2f031a986cb9aa7354cb81aad4af4b067f90d7cdbf745`）在本地 Firefox/WebGL2 的真实运行；**主展示视频** `videos/main-showcase.mp4` 为用户提供并指定为主展示的成片，原文件原样入库。
 - **截图为直接画面**：1600×1000 桌面（JPEG q88），手机为 390×844 @2x（780×1688）；只做 JPEG 编码，无 AI 生成、无合成假画面。
 - **录像为真实操作录屏**：1280×720、30 fps、H.264 MP4，无声；无后期特效或替换画面。原始 WebM 为 Playwright Firefox 录屏，仅裁掉加载前段并转码。
 - **复现**：截图与录像由 `D:\stargate-release-20261221\probe\capture_media.mjs` 与 `record_videos.mjs` 生成；清单见 `evidence/screenshots-manifest.json`、`evidence/video-recording-log*.json`。
@@ -55,7 +55,17 @@
 ### mobile/ — 手机竖屏触屏（3）
 `34-mobile-home.jpg`、`35-mobile-hell.jpg`、`36-mobile-hell-race.jpg`（390×844 触屏上下文独立打开 HTML，可见触屏滑杆与攻击/防御/切换按钮）。
 
-## 录像（3 段，1280×720 / 30 fps / H.264）
+## 主展示视频（用户提供，置于项目主页首屏）
+
+| 文件 | 规格 | 大小 | SHA-256 | 封面 |
+| --- | --- | --- | --- | --- |
+| `videos/main-showcase.mp4` | 120.67 s，960×544，H.264 yuv420p（约 29.7 fps，1.87 Mbps）+ AAC 44.1 kHz 单声道；含旁白字幕与配乐，`moov` 前置可直接流播 | 29,084,709 B | `9AB8A1BFF831B862648BBABF00E0AB45211DD6143CF106298EC2E33D511CC7FF`（与源文件一致） | `videos/posters/main-showcase-poster.jpg`（960×544，封面帧取自视频 2.8 s，叠加「主展示视频 · 02:00 · 点击播放」） |
+
+内容：越野赛道上十车武装混战、护盾/爆炸/武器追踪、武器自由装配，以及经典场地赛、拉力、曼岛 TT、绿色地狱、红牛环等口播展示。
+
+> 说明：片中口播的「一百四十辆赛车／八十多条赛道」为早期版本数据；当前 V19.13 实际为 160 辆 / 9 级、81 条常规路线 + 6 条地狱环线，最新实机以 36 张截图与下方 3 段 V19.13 实录为准。原始文件位于 `C:\Users\Administrator\Documents\xwechat_files\qq94034661_08a9\msg\video\2026-12\7960790e6f0c0cdb8f7cfb28f1dd0d72.mp4`，未作转码或裁剪。
+
+## V19.13 实机录像（3 段，1280×720 / 30 fps / H.264）
 
 | 文件 | 时长 | 大小 | 内容 | 封面 |
 | --- | --- | --- | --- | --- |

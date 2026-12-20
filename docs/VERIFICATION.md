@@ -108,7 +108,10 @@
 | 01-career-race.mp4 | h264 | 1280×720 | 30/1 | 16.8667 s | 8,247,703 B |
 | 02-hell-combat.mp4 | h264 | 1280×720 | 30/1 | 29.3000 s | 13,025,981 B |
 | 03-garage-tuning-tour.mp4 | h264 | 1280×720 | 30/1 | 21.2000 s | 2,108,345 B |
+| main-showcase.mp4（用户提供的主展示视频） | h264 + aac（单声道 44.1 kHz） | 960×544 | 约 29.7 | 120.6741 s | 29,084,709 B |
 
+- 主展示视频：`media/videos/main-showcase.mp4` 与用户源文件（`C:\Users\Administrator\Documents\xwechat_files\qq94034661_08a9\msg\video\2026-12\7960790e6f0c0cdb8f7cfb28f1dd0d72.mp4`）逐字节一致，SHA-256 `9AB8A1BFF831B862648BBABF00E0AB45211DD6143CF106298EC2E33D511CC7FF`；ffprobe 实测 h264 yuv420p 960×544、avg_frame_rate `10854000/361799`、AAC 44.1 kHz 单声道 48 kbps；MP4 原子顺序 `ftyp → moov → free → mdat`（已 faststart）；音轨 mean_volume -12.2 dB、max_volume 0.0 dB。海报 `media/videos/posters/main-showcase-poster.jpg` 取视频 2.8 s 帧并叠加播放按钮与「主展示视频 · 02:00 · 点击播放」。片中口播提及早期版本数据（「一百四十辆赛车／八十多条赛道」），已在 README / media/README 中如实标注；V19.13 当前规格为 160 辆 / 9 级、81+6 条路线。
+- 主展示视频同步位置：GitHub `media/videos/main-showcase.mp4` + README 首屏「主展示视频」；ModelScope Studio 根目录 `main-showcase.mp4` + `main-showcase-poster.jpg` + README 首屏；Hugging Face Space 根目录 `main-showcase.mp4` + `main-showcase-poster.jpg` + README 首屏。
 - 原始录屏（`probe/raw_videos/*.webm`）保留在本地以便复核；发布版仅做无损前后裁剪与 H.264 转码。
 - 说明：录屏无声（Playwright 截屏不采集音频）；如需要带解说/配乐的宣传片，见 `promo/`。
 
