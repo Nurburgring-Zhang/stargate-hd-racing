@@ -14,6 +14,9 @@
 | GitHub Pages | 构建状态 `built`，匿名 HTTPS 拉取首页 35,221,504 B，SHA-256 一致 |
 | ModelScope 创空间 | `Nurburgring/stargate-hd-racing`，`static`，`public`，状态 `Running`；独立域名 `https://nurburgring-stargate-hd-racing.ms.show` 实测返回 35,221,504 B，SHA-256 一致 |
 | ModelScope 网页提交 | `8fb163d9`（README + 10 张截图）→ `3f7b7dcb`（index.html）→ 重新部署 `2026-12-21 01:32` 完成，标题/描述已更新为 V19.13 |
+| GitHub Release | `v19.13`（2026-12-20T17:50:18Z 发布），11 个附件：离线 `index.html`、3 段实机录像、43.4 s 宣传片、5 张宣推海报；链接 `https://github.com/Nurburgring-Zhang/stargate-hd-racing/releases/tag/v19.13` |
+| Hugging Face Space | `Nurburgring/stargate-hd-racing`，`sdk: static`，public，API `runtime.stage=RUNNING`；`https://nurburgring-stargate-hd-racing.static.hf.space/` 匿名可玩；原文件以 `stargate-v19.13.html` 存储，`resolve/main/stargate-v19.13.html` 实测 35,221,504 B、SHA-256 一致；根 `index.html` 为 1.78 KB 引导页（静态 CDN 对大 HTML 附件化问题的绕行，仅 HF 镜像需要） |
+| GitHub 推广提交 | `8787fa6`（验证记录 + 宣推物料：海报、43.4 s 宣传片、原创配乐、全部中英文文案） |
 
 ## 2. 内容事实核对（来自游戏内 UI/DOM，不是推测）
 
@@ -81,6 +84,17 @@
 - 用 390×844 触屏上下文访问 ModelScope 公开页时，ModelScope 外层展示页给游戏 iframe 的尺寸是 **1276×756**（不是 390 宽），iframe 内 `pointer:coarse=false`、`#touch` 的 `display:none`。即：**模型本身的独立页面在手机上触屏控件工作正常（§3.3 与 §4.1 GitHub Pages 手机 PASS），但经 ModelScope 展示页外框时不会触发手机布局**。
 - 这是 ModelScope 展示页外框行为，不是游戏代码缺陷；发布文件未作任何修改。**手机用户建议打开 GitHub Pages 直链**：`https://nurburgring-zhang.github.io/stargate-hd-racing/`；电脑用户两个入口均可。
 - 该限制如实登记，未标记为通过。
+
+### 4.4 Hugging Face Space 镜像（额外海外分发）— ✅ 匿名可玩
+
+- 公开页：`https://huggingface.co/spaces/Nurburgring/stargate-hd-racing`（`sdk: static`、public、`runtime.stage=RUNNING`）；直接应用地址：`https://nurburgring-stargate-hd-racing.static.hf.space/`。
+- 源文件 `stargate-v19.13.html`：`https://huggingface.co/spaces/Nurburgring/stargate-hd-racing/resolve/main/stargate-v19.13.html` 返回 35,221,504 B，SHA-256 与原件一致。根 `index.html` 是 1.78 KB 引导页：`fetch('stargate-v19.13.html')` 后 `document.write` 注入原文件运行；这是为绕开 Hugging Face 静态 CDN 对经网页上传的大 HTML 强制 `Content-Disposition: attachment` 所做的纯平台适配，**没有修改游戏字节**（ModelScope 与 GitHub 均直接托管原 `index.html`，不使用该引导页）。
+- 匿名 Firefox/WebGL2 1440×900（`probe/live_hf.mjs`，`evidence/live-huggingface.json`）：
+  - **竞速生涯 PASS**：`window.ready=true`（首次加载约 15.0 s，经 HF CDN 拉取 35 MB 文件），发车计时到 `00:04.43`，W 3.3 s 达 66 km/h，F 氮气 1.1 s 后 85 km/h、N₂O 60.99%，Esc 暂停打开；`pageerror=0`。
+  - **地狱赛事**：车库出现「武器装配 / 十车混战」；按住 W+E 实测击毁 3 辆（+15），Q 后 HUD `火箭弹 6/6`；`pageerror=0`。
+  - **G 防御补充实测**（`probe/hf_guard_debug.mjs`，`evidence/live-hf-guard-debug.json`）：按住 G 后 300 ms HUD `hftimer1911=格挡`、`hfstate=完美格挡窗口 · 1.3 s`、`hfguard.style.width=100%`；600 ms 变为 `减伤 80% · 1.0 s`；1800 ms 进入 `防 2.6s` 冷却；`active=BODY`、0 页面错误。说明：综合脚本 `live_hf.mjs` 中 G 的 340 ms 单次采样在 HF 较慢渲染下未命中，已用该独立采样复核，非功能缺失。
+  - 匿名请求中唯一非本域 URL 是 HF 自身的 Xet CDN（用于返回 `stargate-v19.13.html`），不是游戏外部依赖；游戏源码本身零外部请求。
+- 注：实测直接打开 `https://nurburgring-stargate-hd-racing.static.hf.space/` 可正常游玩；Hugging Face 的外层 Space 页在无头 Firefox 中触发了文件下载（`3282...htm`）而非内嵌运行，因此对外分享请使用上面的直接应用地址；GitHub Pages 与 ModelScope 两个主入口不受影响。
 
 ## 5. 媒体验证
 

@@ -6,8 +6,9 @@
 **🏁 在线试玩**
 
 - [ModelScope 魔搭创空间（国内直连）](https://www.modelscope.cn/studios/Nurburgring/stargate-hd-racing)
-- [GitHub Pages（海外/桌面/手机独立页面）](https://nurburgring-zhang.github.io/stargate-hd-racing/)
-- 离线运行：下载仓库根目录 [`index.html`](index.html) 双击打开即可（单个 HTML 内嵌全部代码、模型、贴图与音效）。
+- [GitHub Pages（桌面/手机独立页面）](https://nurburgring-zhang.github.io/stargate-hd-racing/)
+- [Hugging Face Space 镜像（海外，直接应用地址）](https://nurburgring-stargate-hd-racing.static.hf.space/) — 如从 HF 外层页面遇到下载提示，请用此直链或 GitHub Pages。
+- 离线运行：下载仓库根目录 [`index.html`](index.html) 或 [Release v19.13](https://github.com/Nurburgring-Zhang/stargate-hd-racing/releases/tag/v19.13) 的 `index.html` 附件双击打开即可（单个 HTML 内嵌全部代码、模型、贴图与音效）。
 
 [![ModelScope Studio](https://img.shields.io/badge/ModelScope_Studio-在线试玩-624aff?style=for-the-badge)](https://www.modelscope.cn/studios/Nurburgring/stargate-hd-racing)
 [![GitHub Pages](https://img.shields.io/badge/GitHub_Pages-在线试玩-1f6feb?style=for-the-badge)](https://nurburgring-zhang.github.io/stargate-hd-racing/)
@@ -113,7 +114,7 @@
 - 发布文件与原始附件逐字节一致：`35,221,504 B`，SHA-256 `9b8fa79c5dcedc849ae2f031a986cb9aa7354cb81aad4af4b067f90d7cdbf745`。
 - 本地 Firefox + WebGL2 实测（桌面 1440×900/1600×1000）：首页加载 `window.ready === true` 约 3.7 s；竞速生涯 3-2-1-GO → 加速 17→37→61→79 km/h → 氮气继续推进到 96 km/h；地狱赛事按住 E 实际击毁 5 车（`+25`），G 键显示 `完美格挡窗口 · 1.3 s` / `减伤 80%`，Q 键切到火箭弹；0 页面异常、0 外部请求。
 - 手机竖屏 390×844 触屏（独立打开 HTML）：无横向溢出；触屏油门按住 2.2 s 达 50 km/h；地狱模式触屏攻击/防御/换武器按钮可见。
-- 线上地址（GitHub Pages / ModelScope）验证结果见 [docs/VERIFICATION.md](docs/VERIFICATION.md)。
+- 线上地址（GitHub Pages / ModelScope / Hugging Face Space 直链）的匿名实测结果、已知平台限制与复跑命令见 [docs/VERIFICATION.md](docs/VERIFICATION.md)；真实发布记录与待发布平台见 [promo/README.md](promo/README.md)。
 
 ## 声明
 

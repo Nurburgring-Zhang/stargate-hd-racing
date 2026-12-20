@@ -23,22 +23,22 @@ Career mode is proper racing.
 • Le Mans, Nordschleife, Isle of Man TT
 
 **3/**
-The part I can't stop fiddling with: EVERY car is tunable.
+The rabbit hole I can't leave: EVERY car is tunable.
 
-• 3 base setups: Balanced / Corners / Top speed
-• Refinement Lv 0–5: +0.6% power, +0.18% grip & top speed per level
-• DRIVER SETUP: steering speed, return speed, 4 tyre grip sliders, brake bias
+• 3 setups: Balanced / Corners / Top speed
+• Refinement Lv 0–5: +0.6% power, +0.18% grip & top speed / level
+• DRIVER SETUP: turn-in, return, 4 tyre grip sliders, brake bias
 
-Save it once — it applies to every car you drive.
+Save once — it applies to every car you drive.
 
 **4/**
-Hell mode is where the steering wheel meets the ammo crate.
+Hell mode: steering wheel meets ammo crate.
 
-• 10 cars, local AI rivals with weapons
-• 22 weapons / 4 families: melee defense, guns, energy, special
-• 3 hardpoints, 6 load points
+• 10 cars, armed local AI rivals
+• 22 weapons / 4 families: melee, guns, energy, special
+• 3 hardpoints / 6 load points
 • 6 presets: Assault, Heavy, Hunter, Breaker, Cryo, Endurance
-• 6 exclusive arenas from neon port to ember canyon
+• 6 arenas: neon port, ember canyon, ice ridge…
 
 **5/**
 How Hell mode scores:
@@ -57,20 +57,22 @@ Shield: +15/s after 2.1 s untouched — only +1/s while still targeted.
 Q swaps weapons. 1–3 picks a hardpoint. Hold E to fire.
 
 **7/**
-V19.13 also adds split timing and highlight replays, plus:
+V19.13 adds split timing + highlight replays, plus:
 
 • 27 three-round championship cups
 • 243 track stars (81 routes × 3)
 • 6 special challenges, incl. new Star Gate Beat
 • 24-stage off-road expedition
-• touch controls for phones
-• one HTML file, zero external CDN dependencies
+• phone touch controls
+• one HTML file, zero external CDN deps
 
 **8/**
-Play it free right now (desktop & mobile browser):
+Play free in your browser:
 
-🏁 GitHub Pages: https://nurburgring-zhang.github.io/stargate-hd-racing/
-🇨🇳 ModelScope: https://www.modelscope.cn/studios/Nurburgring/stargate-hd-racing
-⭐ GitHub + trailer, 36 screenshots & 3 gameplay clips: https://github.com/Nurburgring-Zhang/stargate-hd-racing
+🏁 https://nurburgring-zhang.github.io/stargate-hd-racing/
+🇨🇳 https://www.modelscope.cn/studios/Nurburgring/stargate-hd-racing
+⭐ https://github.com/Nurburgring-Zhang/stargate-hd-racing
+
+Repo has trailer, 36 screenshots & 3 gameplay clips.
 
 #WebGL #ThreeJS #gamedev #webgame #racinggame
