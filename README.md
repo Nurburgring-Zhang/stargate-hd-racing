@@ -5,9 +5,9 @@
 
 **🏁 在线试玩**
 
-- [ModelScope 魔搭创空间（国内直连）](https://www.modelscope.cn/studios/Nurburgring/stargate-hd-racing)
-- [GitHub Pages（桌面/手机独立页面）](https://nurburgring-zhang.github.io/stargate-hd-racing/)
-- [Hugging Face Space 镜像（海外，直接应用地址）](https://nurburgring-stargate-hd-racing.static.hf.space/) — 如从 HF 外层页面遇到下载提示，请用此直链或 GitHub Pages。
+- [ModelScope 魔搭创空间（国内直连）](https://www.modelscope.cn/studios/Nurburgring/stargate-hd-racing) — 项目主页首屏自动播放主展示视频，点击「▶ 进入游戏」加载 V19.13 游戏。
+- [GitHub Pages（桌面/手机独立页面）](https://nurburgring-zhang.github.io/stargate-hd-racing/) — 直接进入游戏，手机触屏实测通过。
+- [Hugging Face Space 镜像（海外）](https://nurburgring-stargate-hd-racing.static.hf.space/) — 项目主页首屏自动播放主展示视频，点击「▶ 进入游戏」加载游戏；`?play=1` 可跳过展示页直达游戏。
 - 离线运行：下载仓库根目录 [`index.html`](index.html) 或 [Release v19.13](https://github.com/Nurburgring-Zhang/stargate-hd-racing/releases/tag/v19.13) 的 `index.html` 附件双击打开即可（单个 HTML 内嵌全部代码、模型、贴图与音效）。
 - 反馈与讨论：[GitHub Discussions #1 · V19.13 发布公告](https://github.com/Nurburgring-Zhang/stargate-hd-racing/discussions/1)。
 

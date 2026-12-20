@@ -8,11 +8,11 @@
 | 平台 | 地址 | 状态（2026-12-21） |
 | --- | --- | --- |
 | GitHub Pages（主站，手机推荐） | https://nurburgring-zhang.github.io/stargate-hd-racing/ | ✅ 在线，V19.13 原文件，SHA-256 一致 |
-| ModelScope 魔搭创空间（国内） | https://www.modelscope.cn/studios/Nurburgring/stargate-hd-racing | ✅ Running / public / static，原文件，SHA-256 一致 |
+| ModelScope 魔搭创空间（国内） | https://www.modelscope.cn/studios/Nurburgring/stargate-hd-racing | ✅ Running；项目主页首屏为展示落地页（静音自动播放主展示视频 + 「进入游戏」），原游戏 `stargate-v19.13.html` SHA-256 一致，主展示视频 SHA-256 与源文件一致 |
 | GitHub 仓库 | https://github.com/Nurburgring-Zhang/stargate-hd-racing | ✅ V19.13，文档/截图/录像/宣推物料齐全 |
-| GitHub Release v19.13 | https://github.com/Nurburgring-Zhang/stargate-hd-racing/releases/tag/v19.13 | ✅ 已发布（非草稿），11 个附件 |
+| GitHub Release v19.13 | https://github.com/Nurburgring-Zhang/stargate-hd-racing/releases/tag/v19.13 | ✅ 已发布（非草稿），13 个附件（含 `main-showcase.mp4` 与海报） |
 | GitHub Discussions #1（发布公告与反馈帖） | https://github.com/Nurburgring-Zhang/stargate-hd-racing/discussions/1 | ✅ 已发布 Announcement，公开可访问 |
-| Hugging Face Space（海外镜像） | https://nurburgring-stargate-hd-racing.static.hf.space/（直接应用地址） | ✅ RUNNING / public / static；原文件字节一致，匿名浏览器可玩。外层 Space 页如遇下载提示请用直链 |
+| Hugging Face Space（海外镜像） | https://nurburgring-stargate-hd-racing.static.hf.space/（直接应用地址） | ✅ RUNNING / public / static；项目主页首屏为展示落地页（静音自动播放主展示视频 + 「进入游戏」），原游戏与主展示视频字节均与源文件一致；外层 Space 页已可内嵌访问 |
 
 ## 2. 视觉物料（`promo/assets/`）
 
@@ -27,6 +27,7 @@
 | `trailer-stargate-v19.13-720p.mp4` | 1280×720，30 fps，43.40 s，H.264 + AAC 立体声，约 14.3 MB | **宣推成片**：实机画面 + 模式卡 + 原创合成电子配乐（120 BPM） |
 | `trailer-poster.jpg` / `trailer-00-intro.jpg` | 1280×720 | 宣传片封面帧 |
 | `trailer-theme-120bpm.mp3` | 立体声 160 kbps | 原创配乐单独分发（用于二创/轮播背景音乐） |
+| **主展示视频** `repo/media/videos/main-showcase.mp4` + `repo/media/videos/posters/main-showcase-poster.jpg` | 960×544，120.67 s，约 29.7 fps，H.264 + AAC 单声道，29,084,709 B；SHA-256 `9AB8A1BF…C7FF`（与用户源文件逐字节一致） | 用户提供并指定为主展示视频；已置于 GitHub README 首屏、ModelScope 与 Hugging Face 项目主页首屏自动播放。**片中口播的「一百四十辆赛车／八十多条赛道」为早期版本数据，页面已标注 V19.13 实际为 160 辆 / 9 级、81+6 条路线** |
 
 设计：深海军蓝底（#06131f 系）、竞速青 `#82F3E6`（生涯）与警示金 `#FFBF62`（地狱）；中文标题用微软雅黑粗体，数字/英文用 Bahnschrift / Segoe UI Bold。所有底图均来自 V19.13 实机截图，无 AI 生成图、无伪造画面。原始海报/宣传片制作脚本保留在本机 `D:\stargate-release-20261221\promo\`（`make_posters.py`、`make_trailer_assets.py`）。
 
@@ -46,7 +47,9 @@
 | `reddit-en.md` | Reddit（r/WebGames、r/ThreeJS 等）+ Show HN | 📦 已就绪，**未发布**（未验证登录） |
 | `press-release-zh.md` | 中文新闻稿 + 英文媒体 pitch 邮件 | 📦 可对外发送 |
 | `github-release-v19.13.md` | GitHub Release 说明 | ✅ 已发布 |
-| `huggingface-space-README.md` | Hugging Face Space 说明页 | ✅ 已发布到 Space |
+| `huggingface-space-README.md` | Hugging Face Space 说明页（含 Main showcase video） | ✅ 已发布到 Space |
+| `modelscope-studio-README.md` | ModelScope Studio 说明页（含主展示视频） | ✅ 已发布到 Studio |
+| `../landing/index.html` | Hugging Face / ModelScope 项目主页展示落地页源文件（主展示视频自动播放 +「进入游戏」按钮；ModelScope 版仅页脚文案不同） | ✅ 已部署到 ModelScope 与 Hugging Face |
 
 ## 4. 实际发布记录（均为本次真实执行）
 
@@ -57,6 +60,7 @@
 | 2026-12-21 01:50 | GitHub Releases | 创建 `v19.13`，附 `index.html`、3 段实拍、宣传片、5 张海报共 11 个附件；更新仓库描述/主页/话题 | ✅ https://github.com/Nurburgring-Zhang/stargate-hd-racing/releases/tag/v19.13 | `gh release view v19.13`（isDraft=false，11 assets） |
 | 2026-12-21 02:03 | GitHub `Nurburgring-Zhang` | 启用 Discussions，在 Announcements 发布 V19.13 发布公告与反馈帖（配主视觉、三入口、Release、宣传片、玩法/验证文档、征集反馈） | ✅ https://github.com/Nurburgring-Zhang/stargate-hd-racing/discussions/1 （匿名 HTTP 200） | GraphQL `createDiscussion` 返回 `number=1` |
 | 2026-12-21 02:01 | ModelScope `Nurburgring` | Studio 基础信息增加标签 `Three.js`、`WebGL`、`3D游戏`、`竞速`，提升站内可检索性 | ✅ PUT 200；管理接口返回 `Tags=[...]`、`Status=Running` | `evidence/ms-tags.json` |
+| 2026-12-21 03:00–03:16 | GitHub / ModelScope / Hugging Face `Nurburgring` | 将用户提供的主展示视频 `main-showcase.mp4`（120.7 s）原样同步并置顶：GitHub 提交 `2dbaded`（README 首屏「主展示视频」+ `media/videos/main-showcase.mp4` + 海报），Release v19.13 追加视频/海报并更新说明（13 附件）；ModelScope 上传视频/海报/README，再把项目主页 `index.html` 改为展示落地页、原游戏移至 `stargate-v19.13.html`（03:15:35 Running）；Hugging Face 上传视频/海报/README，根 `index.html` 改为展示落地页 | ✅ 三平台项目主页均以主展示视频为首屏：ModelScope/HF 静音自动播放（duration 120.674 s、960×544、readyState 4），点「进入游戏」成功启动 V19.13（计时启动、W 加速 48/47 km/h、0 错误）；GitHub README 海报可点击播放；原游戏与视频哈希均一致 | `evidence/ms-showcase-verification.json`、`evidence/hf-showcase-verification.json`、`docs/VERIFICATION.md` |
 | 2026-12-21 01:26–01:32 | ModelScope `Nurburgring`（张弛） | 更新标题/描述为 V19.13；上传 README、10 张精选截图（提交 `8fb163d9`）、`index.html`（提交 `3f7b7dcb`）；确认重新部署 | ✅ 01:32 状态 Running；独立域名返回 35,221,504 B，SHA-256 一致 | `docs/VERIFICATION.md` §4.2；`evidence/live-verification.json` |
 | 2026-12-21 01:55–01:59 | Hugging Face `Nurburgring`（张弛） | 创建公开 static Space；上传原文件为 `stargate-v19.13.html` + 引导页 `index.html` + README；修正 LFS 属性使小引导页内联 | ✅ RUNNING；直链匿名试玩通过（竞速/氮气/暂停；地狱击毁 3 辆 +15、Q 切火箭；G 防御独立验证）；`resolve` 原文件 SHA-256 一致 | `evidence/live-huggingface.json`、`evidence/live-hf-guard-debug.json`、`docs/VERIFICATION.md` §4.4 |
 

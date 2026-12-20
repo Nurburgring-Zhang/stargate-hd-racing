@@ -7,6 +7,14 @@
 
 ![STARGATE V19.13 – Career × Hell](https://raw.githubusercontent.com/Nurburgring-Zhang/stargate-hd-racing/main/promo/assets/cover-dual-1920x1080.jpg)
 
+## 🎬 Main showcase video
+
+[![主展示视频：地狱赛事越野狂战与武器展示（02:00，点击播放）](https://raw.githubusercontent.com/Nurburgring-Zhang/stargate-hd-racing/main/media/videos/posters/main-showcase-poster.jpg)](https://github.com/Nurburgring-Zhang/stargate-hd-racing/blob/main/media/videos/main-showcase.mp4)
+
+▶ **[Watch the main showcase video — `main-showcase.mp4` (120.7 s, 960×544, H.264 + AAC, narrated subtitles & soundtrack)](https://github.com/Nurburgring-Zhang/stargate-hd-racing/blob/main/media/videos/main-showcase.mp4)** — also attached to this release and embedded prominently on the GitHub, ModelScope and Hugging Face project pages.
+
+> Note: this user-provided showcase film is stored unchanged (29,084,709 bytes, SHA-256 `9AB8A1BFF831B862648BBABF00E0AB45211DD6143CF106298EC2E33D511CC7FF`). Its narration quotes earlier-version figures ("140 cars / 80+ tracks"); the current V19.13 build actually has **160 cars / 9 classes and 81 regular routes + 6 Hell arenas** — see the docs, 36 screenshots and the three V19.13 gameplay clips for current footage.
+
 ## What's new in V19.13
 
 ### Two ways to race
@@ -29,6 +37,7 @@
 
 ## Media & docs
 - 36 curated screenshots: `media/screenshots/`
+- Main showcase video (user-provided, 120.7 s with narration): `media/videos/main-showcase.mp4`
 - 3 gameplay clips (1280×720 / 30 fps, H.264): `media/videos/`
 - 43 s trailer with original synth soundtrack: `promo/assets/trailer-stargate-v19.13-720p.mp4`
 - Full gameplay & rules: `docs/GAMEPLAY.md`

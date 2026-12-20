@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>星门竞速 · 世界巡回赛 V19.13 | STARGATE</title>
+<style>
+:root{color-scheme:dark;--bg:#06131f;--panel:#0b1d2e;--line:rgba(163,208,220,.18);--gold:#ffbf62;--aqua:#82f3e6;--text:#f8fbff;--muted:#a9c0cf}
+*{box-sizing:border-box}
+html,body{margin:0;background:radial-gradient(1200px 700px at 78% -8%,#12364b 0%,#071725 48%,var(--bg) 100%);color:var(--text);font:16px/1.65 "Microsoft YaHei","Noto Sans SC","Segoe UI",sans-serif;min-height:100%}
+a{color:var(--aqua);text-decoration:none}
+a:hover{text-decoration:underline}
+.wrap{max-width:1120px;margin:0 auto;padding:22px 22px 40px}
+header{display:flex;align-items:center;justify-content:space-between;gap:18px;flex-wrap:wrap;margin-bottom:20px}
+.brand{display:flex;align-items:baseline;gap:12px;letter-spacing:.12em;font-weight:800;font-size:18px}
+.brand small{font-weight:600;font-size:12px;color:var(--muted);letter-spacing:.08em}
+nav{display:flex;gap:18px;flex-wrap:wrap;font-size:14px;font-weight:700}
+nav a{color:#d7e8f2}
+nav a:hover{color:var(--aqua)}
+.hero{display:grid;grid-template-columns:minmax(0,1.65fr) minmax(260px,.85fr);gap:24px;align-items:stretch;background:linear-gradient(145deg,rgba(11,29,46,.95),rgba(8,22,36,.9));border:1px solid var(--line);border-radius:22px;padding:16px;box-shadow:0 24px 70px rgba(0,0,0,.38)}
+.videoBox{position:relative;background:#020a12;border-radius:14px;overflow:hidden;border:1px solid rgba(255,255,255,.09);aspect-ratio:960/544;width:100%}
+.videoBox video{display:block;width:100%;height:100%;object-fit:contain;background:#020a12}
+.info{display:flex;flex-direction:column;justify-content:center;padding:10px 12px 10px 4px}
+.kicker{font-size:12px;font-weight:800;letter-spacing:.16em;color:var(--gold);margin-bottom:8px}
+h1{font-size:36px;line-height:1.22;margin:0 0 12px;font-weight:900;letter-spacing:.01em}
+h1 span{color:var(--muted);font-size:20px;font-weight:700;white-space:nowrap}
+.info p{margin:0 0 12px;color:#dcebf4;font-size:15.5px}
+.info .note{font-size:13px;color:var(--muted);border-left:3px solid var(--gold);padding-left:12px;margin:6px 0 18px}
+.ctaRow{display:flex;gap:14px;flex-wrap:wrap;align-items:center;margin-top:22px}
+.enter{appearance:none;border:0;cursor:pointer;border-radius:14px;padding:16px 28px;background:linear-gradient(180deg,#ffd388,#ffb347);color:#08131e;font:900 20px/1.2 "Microsoft YaHei","Segoe UI",sans-serif;box-shadow:0 10px 28px rgba(255,183,71,.28);transition:transform .15s ease,filter .15s ease}
+.enter:hover{transform:translateY(-2px);filter:brightness(1.04)}
+.enter:disabled{opacity:.6;cursor:wait;transform:none}
+.enter small{display:block;font-size:12px;font-weight:700;opacity:.78;margin-top:4px}
+.links{display:flex;gap:10px;flex-wrap:wrap}
+.pill{display:inline-flex;align-items:center;gap:8px;border:1px solid var(--line);border-radius:999px;padding:10px 16px;font-weight:800;font-size:14px;color:#e7f3fa;background:rgba(9,24,38,.72)}
+.pill:hover{border-color:var(--aqua);text-decoration:none}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin-top:18px}
+.chip{font-size:13px;font-weight:800;padding:7px 13px;border-radius:10px;border:1px solid rgba(130,243,230,.28);color:var(--aqua);background:rgba(130,243,230,.06)}
+.chip.gold{color:var(--gold);border-color:rgba(255,191,98,.3);background:rgba(255,191,98,.07)}
+footer{margin-top:22px;color:var(--muted);font-size:13px;display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
+#boot{position:fixed;inset:0;background:radial-gradient(900px 500px at 50% 30%,#12364b,#06131f 65%);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;padding:24px;text-align:center;z-index:10}
+#boot[hidden]{display:none}
+#boot .s{color:var(--aqua);font-weight:800;letter-spacing:.12em}
+#boot .t{font-size:30px;font-weight:900}
+#boot .msg{color:var(--muted);max-width:600px;font-size:14px}
+#boot .bar{width:min(360px,72vw);height:4px;border-radius:99px;background:rgba(255,255,255,.1);overflow:hidden}
+#boot .bar i{display:block;width:36%;height:100%;background:linear-gradient(90deg,var(--aqua),var(--gold));border-radius:99px;animation:slide 1.25s ease-in-out infinite alternate}
+@keyframes slide{from{transform:translateX(-20%)}to{transform:translateX(245%)}}
+@media(max-width:860px){.hero{grid-template-columns:1fr;gap:14px;padding:12px}h1{font-size:29px}.info{padding:4px 6px 6px}.wrap{padding:16px 14px 28px}.ctaRow{margin-top:14px}.enter{width:100%}}
+</style>
+</head>
+<body>
+<div class="wrap" id="landing">
+  <header>
+    <div class="brand">STARGATE <small>/ WORLD TOUR · V19.13</small></div>
+    <nav>
+      <a href="https://github.com/Nurburgring-Zhang/stargate-hd-racing" target="_blank" rel="noopener">GitHub 仓库</a>
+      <a href="https://www.modelscope.cn/studios/Nurburgring/stargate-hd-racing" target="_blank" rel="noopener">ModelScope 创空间</a>
+      <a href="https://nurburgring-zhang.github.io/stargate-hd-racing/" target="_blank" rel="noopener">GitHub Pages</a>
+    </nav>
+  </header>
+
+  <section class="hero" aria-label="主展示视频">
+    <div class="videoBox">
+      <video id="showcase" controls playsinline preload="metadata" poster="main-showcase-poster.jpg" autoplay muted loop>
+        <source src="main-showcase.mp4" type="video/mp4">
+        您的浏览器不支持 HTML5 视频，请<a href="main-showcase.mp4">下载主展示视频</a>。
+      </video>
+    </div>
+    <div class="info">
+      <div class="kicker">MAIN SHOWCASE · 02:00</div>
+      <h1>主展示视频 <span>· 星门竞速 V19.13</span></h1>
+      <p>越野赛道十车武装混战、护盾与爆炸、武器自由装配与追踪；还有经典场地赛、拉力、曼岛 TT、绿色地狱与红牛环。</p>
+      <p class="note">片中口播的「一百四十辆赛车／八十多条赛道」为早期版本数据；当前 V19.13 实际为 <b>160 辆 / 9 个级别、81 条常规路线 + 6 条地狱环线</b>。最新实机截图与实录见 GitHub 仓库。</p>
+      <div class="chips">
+        <span class="chip">160 辆 · 9 个级别</span>
+        <span class="chip">81 + 6 条赛道</span>
+        <span class="chip gold">22 件武器 · 十车混战</span>
+        <span class="chip">全车可调校 · 可调操控</span>
+      </div>
+    </div>
+  </section>
+
+  <div class="ctaRow">
+    <button class="enter" id="playGame" type="button">▶ 进入游戏<small>V19.13 · 35 MB 单文件 · 免费</small></button>
+    <div class="links">
+      <a class="pill" href="https://github.com/Nurburgring-Zhang/stargate-hd-racing/releases/tag/v19.13" target="_blank" rel="noopener">⬇ Release v19.13</a>
+      <a class="pill" href="https://github.com/Nurburgring-Zhang/stargate-hd-racing/tree/main/media" target="_blank" rel="noopener">🖼 36 张截图 · 实录</a>
+      <a class="pill" href="https://github.com/Nurburgring-Zhang/stargate-hd-racing/discussions/1" target="_blank" rel="noopener">💬 发布公告与反馈</a>
+    </div>
+  </div>
+
+  <footer>
+    <span>打开即玩的 Three.js 单文件 3D 竞速网页游戏 · 竞速生涯 × 地狱赛事 · 桌面键鼠 / 手机触屏</span>
+    <span>STARGATE V19.13 · Hugging Face Space 镜像</span>
+  </footer>
+</div>
+
+<div id="boot" hidden>
+  <div class="s">STARGATE / WORLD TOUR · V19.13</div>
+  <div class="t">星门竞速 · 世界巡回赛</div>
+  <div class="bar"><i></i></div>
+  <div class="msg" id="msg">正在加载游戏（35 MB 单文件，加载完成后自动进入车库）…</div>
+</div>
+
+<script>
+(function () {
+  var btn = document.getElementById('playGame');
+  var landing = document.getElementById('landing');
+  var boot = document.getElementById('boot');
+  var msg = document.getElementById('msg');
+  var busy = false;
+  async function startGame() {
+    if (busy) return; busy = true;
+    if (btn) btn.disabled = true;
+    var v = document.getElementById('showcase'); if (v) { try { v.pause(); } catch (e) {} }
+    landing.hidden = true; landing.style.display = 'none'; boot.hidden = false;
+    try {
+      var res = await fetch('stargate-v19.13.html', { cache: 'force-cache' });
+      if (!res.ok) throw new Error('HTTP ' + res.status);
+      var html = await res.text();
+      if (html.length < 30000000 || html.indexOf('STARGATE') === -1) throw new Error('文件不完整');
+      document.open(); document.write(html); document.close();
+    } catch (e) {
+      busy = false;
+      msg.innerHTML = '加载失败：' + String((e && e.message) || e) + '<br>请刷新重试，或打开 <a href="https://nurburgring-zhang.github.io/stargate-hd-racing/">GitHub Pages 在线试玩</a>';
+    }
+  }
+  if (btn) btn.addEventListener('click', startGame);
+  if (location.search.indexOf('play=1') >= 0 || location.hash === '#play') startGame();
+  window.STARGATE_SHOWCASE = { startGame: startGame };
+})();
+</script>
+</body>
+</html>

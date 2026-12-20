@@ -16,12 +16,20 @@ license: other
 
 ![STARGATE V19.13 — Career × Hell](https://raw.githubusercontent.com/Nurburgring-Zhang/stargate-hd-racing/main/promo/assets/cover-dual-1920x1080.jpg)
 
+## 🎬 Main showcase video
+
+[![STARGATE main showcase video — click to play (02:00)](https://huggingface.co/spaces/Nurburgring/stargate-hd-racing/resolve/main/main-showcase-poster.jpg)](https://huggingface.co/spaces/Nurburgring/stargate-hd-racing/resolve/main/main-showcase.mp4)
+
+▶ **[Click to play the main showcase video — `main-showcase.mp4` (120.7 s, 960×544, H.264 + AAC, narrated Chinese subtitles & soundtrack)](https://huggingface.co/spaces/Nurburgring/stargate-hd-racing/resolve/main/main-showcase.mp4)**
+
+> Note: this is the user-provided showcase film (original file uploaded unchanged: 29,084,709 bytes, SHA-256 `9AB8A1BFF831B862648BBABF00E0AB45211DD6143CF106298EC2E33D511CC7FF`). Some narration quotes earlier-version figures ("140 cars / 80+ tracks"); the current V19.13 build actually has **160 cars / 9 classes and 81 regular routes + 6 Hell arenas** — see the docs, 36 screenshots and the three V19.13 gameplay clips below for current footage.
+
 ## ▶️ Play free
 
-- **This Space (direct app URL):** https://nurburgring-stargate-hd-racing.static.hf.space/ — loads a tiny `index.html` bootstrapper that streams `stargate-v19.13.html`, the exact V19.13 source (35,221,504 bytes, SHA-256 `9b8fa79c5dcedc849ae2f031a986cb9aa7354cb81aad4af4b067f90d7cdbf745`). If the outer Hugging Face Space page offers a download instead of embedding the app (observed in headless Firefox because the static CDN marks uploaded HTML as attachments), open the direct app URL above or use GitHub Pages.
+- **This Space (direct app URL):** https://nurburgring-stargate-hd-racing.static.hf.space/ — opens on the **main showcase video** (`main-showcase.mp4`, 120.7 s, with original narration subtitles & soundtrack) with a prominent **「▶ 进入游戏」** button. Clicking it streams `stargate-v19.13.html`, the exact V19.13 source (35,221,504 bytes, SHA-256 `9b8fa79c5dcedc849ae2f031a986cb9aa7354cb81aad4af4b067f90d7cdbf745`). Direct auto-start link for the game: `https://nurburgring-stargate-hd-racing.static.hf.space/?play=1`. If the outer Hugging Face Space page offers a download instead of embedding the app, open the direct app URL above or use GitHub Pages.
 - **GitHub Pages (recommended for mobile):** https://nurburgring-zhang.github.io/stargate-hd-racing/
 - **ModelScope Studio (China mirror):** https://www.modelscope.cn/studios/Nurburgring/stargate-hd-racing
-- **GitHub repo — docs, 36 screenshots, 3 gameplay clips, 43 s trailer:** https://github.com/Nurburgring-Zhang/stargate-hd-racing
+- **GitHub repo — docs, 36 screenshots, main showcase video, 3 gameplay clips, 43 s trailer:** https://github.com/Nurburgring-Zhang/stargate-hd-racing
 - **Release v19.13 (offline HTML + assets):** https://github.com/Nurburgring-Zhang/stargate-hd-racing/releases/tag/v19.13
 
 ## Two ways to race
