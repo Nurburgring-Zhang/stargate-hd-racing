@@ -1,24 +1,4 @@
 node_modules/
-candidate*.html
-.acs/
-__pycache__/
-*.pyc
-
-# local scratch scripts
-scripts/*.mjs
-!scripts/verify_interactive.mjs
-!scripts/live_verify.mjs
-!scripts/mobile_touch2.mjs
-!scripts/explore_game.mjs
-!scripts/explore_v2_home.mjs
-
-# evidence: only publish the release evidence referenced by README
-evidence/*
-!evidence/verify.json
-!evidence/verify.log
-!evidence/live-verify.json
-!evidence/sheet-game.jpg
-!evidence/sheet-mobile.jpg
-!evidence/live-home.png
-!evidence/live-race.png
-!evidence/game-04-pause.png
+.DS_Store
+Thumbs.db
+*.log
